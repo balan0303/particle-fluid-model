@@ -20,3 +20,8 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Parametre taramasi ciktilari
+sonuclar/
+sonuclar_log.txt
+girdi/
