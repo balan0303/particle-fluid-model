@@ -25,3 +25,9 @@ Thumbs.db
 sonuclar/
 sonuclar_log.txt
 girdi/
+
+# Parametre taramasi ciktilari
+sonuclar/
+sonuclar_hassas/
+sonuclar_log.txt
+girdi/
